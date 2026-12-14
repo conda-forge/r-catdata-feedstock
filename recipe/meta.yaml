@@ -3,7 +3,7 @@
 
 package:
   name: r-catdata
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 033fbfbe02ae790f682ebfcc1d6cd7afb9ecee9d1a434e0aadf45f1a40bd47bb
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
